@@ -15,7 +15,6 @@
 (load "_buffers.el")
 
 (add-to-list 'load-path "~/.emacs.d/mod/editing")
-(load "_path.el")
 (load "_magit.el")
 (load "_backup.el")
 (load "_yesno.el")
