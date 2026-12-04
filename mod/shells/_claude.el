@@ -10,7 +10,12 @@ remainder of the double-width slot, inserting a gap after every
 character.  Block elements must ink the full line box or TUI art
 drawn with them shows horizontal stripes; Sarasa Term K satisfies
 both at 13px (ascii 7px, hangul 14px, block ink = row 17px) while
-D2Coding's blocks only cover 12px of its 15px rows."
+D2Coding's blocks only cover 12px of its 15px rows.
+Install on a new machine with `brew install --cask
+font-sarasa-gothic' (full family), or copy just the four
+SarasaTermK Regular/Bold/Italic/BoldItalic TTFs from
+https://github.com/be5invis/Sarasa-Gothic/releases into
+~/Library/Fonts/."
     (cond
      ((find-font (font-spec :family "Sarasa Term K"))
       (face-remap-add-relative 'default :family "Sarasa Term K" :height 130))
